@@ -1,0 +1,261 @@
+.qwerty-apps {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 8px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tab {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 16px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  color: white;
+}
+
+.tab.active {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.apps-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.apps-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.app-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateX(4px);
+}
+
+.app-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.app-card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app-card-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+}
+
+.app-card-category {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.app-card-action {
+  display: flex;
+  align-items: center;
+}
+
+.install-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #00e5ff;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.install-button:hover {
+  transform: scale(1.1);
+  background: #00b8d4;
+}
+
+.open-button, .install-button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 36px;
+  min-width: 70px;
+}
+
+.open-button {
+  background: #4caf50;
+  color: white;
+}
+
+.open-button:hover {
+  background: #43a047;
+  transform: scale(1.05);
+}
+
+.install-button {
+  background: #00e5ff;
+  color: white;
+}
+
+.install-button:hover {
+  background: #00b8d4;
+  transform: scale(1.05);
+}
+
+.downloading-badge {
+  font-size: 18px;
+  animation: spin 1s linear infinite;
+}
+
+.uninstall-button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.uninstall-button:hover {
+  background: rgba(255, 0, 0, 0.2);
+}
+
+/* App Detail */
+.app-detail {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.detail-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.detail-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+}
+
+.detail-description {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+.detail-info {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.detail-actions {
+  margin-top: auto;
+  width: 100%;
+}
+
+.action-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-button.install {
+  background: #00e5ff;
+  color: white;
+}
+
+.action-button.install:hover {
+  background: #00b8d4;
+  transform: translateY(-2px);
+}
+
+.action-button.uninstall {
+  background: #f44336;
+  color: white;
+}
+
+.action-button.uninstall:hover {
+  background: #d32f2f;
+}
+
+.action-button.downloading {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+}
+
+.empty-installed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 12px;
+}
+
+.empty-icon {
+  font-size: 48px;
+}
+
+.empty-text {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.5);
+}

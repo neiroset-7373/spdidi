@@ -1,0 +1,89 @@
+.phone-frame {
+  position: relative;
+  width: 360px;
+  height: 740px;
+  padding: 8px;
+  background: linear-gradient(145deg, #2d2d2d, #1a1a1a);
+  border-radius: 44px;
+  box-shadow:
+    0 0 0 2px #3a3a3a,
+    0 15px 40px rgba(0, 0, 0, 0.5),
+    0 0 80px rgba(0, 0, 0, 0.3);
+  animation: scaleIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+}
+
+.phone-bezel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  border-radius: 38px;
+  overflow: hidden;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.8);
+}
+
+.front-camera {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  background: #1a1a1a;
+  border-radius: 50%;
+  border: 1.5px solid #333;
+  z-index: 100;
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.8);
+}
+
+.front-camera::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3.5px;
+  height: 3.5px;
+  background: radial-gradient(circle, #4a9eff 0%, #1a1a1a 70%);
+  border-radius: 50%;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: 36px;
+  overflow: hidden;
+  position: relative;
+}
+
+.screen-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-side-buttons {
+  position: absolute;
+  right: -6px;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.phone-side-buttons .button {
+  width: 4px;
+  height: 50px;
+  background: linear-gradient(90deg, #4a4a4a, #2d2d2d);
+  border-radius: 2px;
+}
+
+.phone-side-buttons .power-button {
+  height: 70px;
+  margin-top: 20px;
+}
+
+/* Phone frame always black - no theme variations */

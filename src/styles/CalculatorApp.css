@@ -1,0 +1,86 @@
+.calculator-app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  animation: scaleIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.calculator-display {
+  padding: 20px;
+  text-align: right;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.calc-operation {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.5);
+  min-height: 24px;
+}
+
+.calc-result {
+  font-size: 48px;
+  font-weight: 300;
+  color: white;
+  word-break: break-all;
+}
+
+.calculator-pad {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  gap: 8px;
+}
+
+.calc-row {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+}
+
+.calc-btn {
+  flex: 1;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calc-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.calc-btn:active {
+  transform: scale(0.92);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.calc-btn.op {
+  background: #ff9800;
+  color: white;
+}
+
+.calc-btn.op:hover {
+  background: #f57c00;
+}
+
+.calc-btn.clear {
+  background: #f44336;
+  color: white;
+}
+
+.calc-btn.clear:hover {
+  background: #d32f2f;
+}
+
+.calc-btn.zero {
+  flex: 2.15;
+  border-radius: 50px;
+}
